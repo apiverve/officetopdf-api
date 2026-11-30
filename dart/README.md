@@ -1,6 +1,6 @@
 # Office to PDF API - Dart/Flutter Client
 
-Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Paid plans can convert only selected pages and set landscape orientation.
+Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Wide spreadsheets can be fitted one sheet per page. Paid plans can convert only selected pages and set landscape orientation.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_officetopdf.svg)](https://pub.dev/packages/apiverve_officetopdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_officetopdf: ^1.2.6
+  apiverve_officetopdf: ^1.2.7
 ```
 
 Then run:

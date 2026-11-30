@@ -54,6 +54,7 @@ final _formatPatterns = {
 /// * [document] - The document to convert (up to 10 MB): doc, docx, xls, xlsx, ppt, pptx, odt, ods, odp, rtf, txt or csv, or a public URL to one
 /// * [pageRanges] - Pages to convert, such as 1-3,5. Converts the whole document when omitted [maxLength: 100]
 /// * [landscape] - Lay the pages out in landscape orientation
+/// * [singlePageSheets] - Fit each spreadsheet sheet onto a single page, so wide sheets keep all their columns together. Spreadsheet inputs only
 class OfficetopdfClient {
   final String apiKey;
   final String baseUrl;
@@ -64,6 +65,7 @@ class OfficetopdfClient {
     'document': ValidationRule(type: 'string', required: false),
     'pageRanges': ValidationRule(type: 'string', required: false, maxLength: 100),
     'landscape': ValidationRule(type: 'boolean', required: false),
+    'singlePageSheets': ValidationRule(type: 'boolean', required: false),
   };
 
   OfficetopdfClient(this.apiKey, {
