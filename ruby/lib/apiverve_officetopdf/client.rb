@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'document' => { type: 'string', required: false }, 'pageRanges' => { type: 'string', required: false, max_length: 100 }, 'landscape' => { type: 'boolean', required: false } }
+      VALIDATION_RULES = { 'document' => { type: 'string', required: false }, 'pageRanges' => { type: 'string', required: false, max_length: 100 }, 'landscape' => { type: 'boolean', required: false }, 'singlePageSheets' => { type: 'boolean', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
