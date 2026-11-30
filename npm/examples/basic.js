@@ -25,7 +25,8 @@ api.executeWithFile(filePath,
     {
         fields: {
         pageRanges: '1-2',
-        landscape: 'landscape'
+        landscape: 'landscape',
+        singlePageSheets: 'singlePageSheets'
         }
     }, function (error, data) {
     if (error) {

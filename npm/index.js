@@ -30,7 +30,7 @@ class officetopdfWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/officetopdf';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"document":{"type":"string","required":false},"pageRanges":{"type":"string","required":false,"maxLength":100},"landscape":{"type":"boolean","required":false,"default":false}};
+        this.validationRules = {"document":{"type":"string","required":false},"pageRanges":{"type":"string","required":false,"maxLength":100},"landscape":{"type":"boolean","required":false,"default":false},"singlePageSheets":{"type":"boolean","required":false,"default":false}};
     }
 
     /**

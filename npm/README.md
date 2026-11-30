@@ -1,6 +1,6 @@
 # Office to PDF API
 
-Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Paid plans can convert only selected pages and set landscape orientation.
+Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Wide spreadsheets can be fitted one sheet per page. Paid plans can convert only selected pages and set landscape orientation.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/officetopdf.svg)](https://www.npmjs.com/package/@apiverve/officetopdf)
 
@@ -69,12 +69,14 @@ Pass additional parameters via `options.fields`:
 |-----------|------|-------------|
 | `pageRanges` | string | Pages to convert, such as 1-3,5. Converts the whole document when omitted |
 | `landscape` | boolean | Lay the pages out in landscape orientation |
+| `singlePageSheets` | boolean | Fit each spreadsheet sheet onto a single page, so wide sheets keep all their columns together. Spreadsheet inputs only |
 
 ```javascript
 api.executeWithFile('/path/to/file', {
     fields: {
         pageRanges: '1-2',
-        landscape: 'landscape'
+        landscape: 'landscape',
+        singlePageSheets: 'singlePageSheets'
     }
 });
 ```
@@ -94,7 +96,8 @@ api.executeWithFile(filePath,
     {
         fields: {
         pageRanges: '1-2',
-        landscape: 'landscape'
+        landscape: 'landscape',
+        singlePageSheets: 'singlePageSheets'
         }
     }, function (error, data) {
     if (error) {
