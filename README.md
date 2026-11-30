@@ -1,6 +1,6 @@
 # [Office to PDF API](https://apiverve.com/marketplace/officetopdf?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Paid plans can convert only selected pages and set landscape orientation.
+Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Wide spreadsheets can be fitted one sheet per page. Paid plans can convert only selected pages and set landscape orientation.
 
 The Office to PDF API provides a simple, reliable way to integrate office to pdf functionality into your applications. Built for developers who need production-ready office to pdf capabilities without the complexity of building from scratch.
 
