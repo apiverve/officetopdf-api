@@ -1,6 +1,6 @@
 # Office to PDF API - PHP Package
 
-Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Paid plans can convert only selected pages and set landscape orientation.
+Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Wide spreadsheets can be fitted one sheet per page. Paid plans can convert only selected pages and set landscape orientation.
 
 ## Installation
 
@@ -30,7 +30,8 @@ $client = new Client('YOUR_API_KEY');
 $response = $client->execute([
     'document' => '',
     'pageRanges' => '1-2',
-    'landscape' => 
+    'landscape' => ,
+    'singlePageSheets' => 
 ]);
 
 // Print the response

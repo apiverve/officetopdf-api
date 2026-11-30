@@ -36,7 +36,8 @@ class Client
     private const VALIDATION_RULES = [
         'document' => ['type' => 'string', 'required' => false],
         'pageRanges' => ['type' => 'string', 'required' => false, 'maxLength' => 100],
-        'landscape' => ['type' => 'boolean', 'required' => false]
+        'landscape' => ['type' => 'boolean', 'required' => false],
+        'singlePageSheets' => ['type' => 'boolean', 'required' => false]
     ];
 
     /**
