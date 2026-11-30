@@ -69,7 +69,8 @@ namespace APIVerve.API.OfficetoPDF
         {
             { "document", new ValidationRule { Type = "string", Required = false } },
             { "pageRanges", new ValidationRule { Type = "string", Required = false, MaxLength = 100 } },
-            { "landscape", new ValidationRule { Type = "boolean", Required = false } }
+            { "landscape", new ValidationRule { Type = "boolean", Required = false } },
+            { "singlePageSheets", new ValidationRule { Type = "boolean", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>

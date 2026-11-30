@@ -1,7 +1,7 @@
 Office to PDF API
 ============
 
-Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Paid plans can convert only selected pages and set landscape orientation.
+Office to PDF converts Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV files to PDF and returns a download link valid for 2 days, with the page count of the result. Upload the file or send its URL. Wide spreadsheets can be fitted one sheet per page. Paid plans can convert only selected pages and set landscape orientation.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.OfficetoPDF.svg)](https://www.nuget.org/packages/APIVerve.API.OfficetoPDF)

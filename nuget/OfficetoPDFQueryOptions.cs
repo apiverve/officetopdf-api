@@ -27,5 +27,11 @@ namespace APIVerve.API.OfficetoPDF
         /// </summary>
         [JsonProperty("landscape")]
         public bool? Landscape { get; set; }
+
+        /// <summary>
+        /// Fit each spreadsheet sheet onto a single page, so wide sheets keep all their columns together. Spreadsheet inputs only
+        /// </summary>
+        [JsonProperty("singlePageSheets")]
+        public bool? SinglePageSheets { get; set; }
     }
 }
